@@ -2,7 +2,7 @@
 
 Explore interlocking drum parts, arrange variations and write MIDI into a LUNA session.
 
-**[Download Rhythm Atlas 0.6.2 for LUNA](https://github.com/voltperoctave/rhythm-atlas-luna/releases/download/v0.6.2-beta/RhythmAtlas.lunaaddon)** · [EventField Audio](https://www.eventfieldaudio.com/rhythm-atlas/)
+**[Download Rhythm Atlas 0.6.2 for LUNA](https://github.com/voltperoctave/rhythm-atlas-luna/releases/download/v0.6.2/RhythmAtlas.lunaaddon)** · [EventField Audio](https://www.eventfieldaudio.com/rhythm-atlas/)
 
 ## Get started
 
